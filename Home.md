@@ -37,7 +37,7 @@ Before starting, ensure you have:
 ##  Getting Started
 ### 1. **Clone the Repository:**
 ```bash
-git clone https://github.com/sandipmaity/embedded-systems-roadmap.git
+git clone https://github.com/sandipmaity/learn-embedded-systems.git
 ```
 ### 2. **Explore Weekly Folders:** Each folder contains README files with detailed study plans.
 ### 3. **Follow the Weekly Tasks:** Complete tasks and commit your progress.
