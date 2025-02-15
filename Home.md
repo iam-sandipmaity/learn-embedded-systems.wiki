@@ -15,7 +15,7 @@ Welcome to the comprehensive Wiki for the **Embedded Systems Learning Roadmap** 
 - [FAQs](#faqs)
 
 ---
-## 🌟 Introduction
+##  Introduction
 The **Embedded Systems Learning Roadmap** is designed to help learners master embedded systems development with **STM32 microcontrollers, IoT, RTOS**, and more. By following the structured weekly content and projects, you will build a strong foundation and gain practical experience in real-world embedded systems.
 
 ---
